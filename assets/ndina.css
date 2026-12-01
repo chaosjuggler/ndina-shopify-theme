@@ -121,3 +121,10 @@ h1, h2, h3, .h0, .h1, .h2, .h3 { letter-spacing: 0.04em; text-transform: upperca
 .ndina-cur-notice{margin:0;padding:.7rem 2rem;text-align:center;font-size:1.2rem;background:#F1EBE0;color:#1A1A1A}
 .ndina-cur-notice[hidden]{display:none}
 @media (max-width:749px){.ndina-topbar__nav{gap:1.2rem}.ndina-cur-notice{padding:.7rem 1.6rem}}
+.utility-bar{background:linear-gradient(100deg,#0B3C8C 0%,#1F6FE0 45%,#0B3C8C 100%)!important;border:0!important;position:relative;overflow:hidden}
+.utility-bar::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);background-size:250% 100%;background-position:150% 0;animation:ndinaBlueShine 3.2s linear infinite}
+@keyframes ndinaBlueShine{from{background-position:150% 0}to{background-position:-100% 0}}
+.utility-bar .announcement-bar__message,.utility-bar .announcement-bar__link{color:#fff!important;font-weight:600;position:relative;z-index:1}
+.utility-bar .announcement-bar__message{font-size:1.15rem;letter-spacing:.14em}
+.utility-bar .announcement-bar__message svg{color:#fff!important}
+@media (prefers-reduced-motion:reduce){.utility-bar::after{animation:none;opacity:.0}}
