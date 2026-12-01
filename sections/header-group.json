@@ -12,7 +12,7 @@
       "type": "announcement-bar",
       "settings": {
         "color_scheme": "scheme-1",
-        "show_line_separator": true,
+        "show_line_separator": false,
         "show_social": false,
         "auto_rotate": false,
         "change_slides_speed": 5,
@@ -23,7 +23,7 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Opening offer: 15% off all fine art giclée prints with code MARAUTAKI15 until 30 Nov. Shop giclée prints",
+            "text": "15% off Fine Art Prints with CODE: HOLIDAY26",
             "text_alignment": "center",
             "color_scheme": "scheme-1",
             "link": "shopify://collections/fine-art-giclee-prints"
